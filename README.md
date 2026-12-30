@@ -1,6 +1,6 @@
 # Collegemgnt
-Atharv goythale
-Rushikesh
-Harshal 
-kunal
-harshad
+Atharv Goythale
+Rushikesh Kandurke
+Harshal Kasliwal
+Kunal Kandhare
+Harshad Chandanshive
